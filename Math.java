@@ -28,5 +28,13 @@ public class Math {
 		
 		return Remainder;
 	}	
+
+	public static int Mult (int num1, int numb2) {
+
+		int result = num1 * num2;
+
+		return result;
+
+	}
 }
 
