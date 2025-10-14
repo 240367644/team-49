@@ -1,5 +1,32 @@
 package Math;
 
 public class Math {
-
+	/*************************************
+	 Developer: Kyle Lieu
+	 University ID: 240367644
+	 Function: This function takes two integer inputs,
+	 the first being the base and the second being the coefficient,
+	 then returns a number (the first input raised by the second)
+	 *************************************/
+	public static int Power(int a, int b) {
+		int Result = a^b;
+		
+		return Result;
+	}
+	
+	/*************************************
+	 Developer: Kyle Lieu
+	 University ID: 240367644
+	 Function: This function takes two  integer inputs, 
+	 divides the first by the second, 
+	 then returns the remainder.
+	 *************************************/
+	
+	public static int Mod(int a, int b){
+        
+		int Remainder = a%b;
+		
+		return Remainder;
+	}	
 }
+
