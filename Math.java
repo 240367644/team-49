@@ -44,5 +44,26 @@ public class Math {
 		return result;
 
 	}
+
+		/*************************************
+	 Developer: Ming Hay Wu
+	 University ID: 240072047
+	 Function: This function takes two  integer inputs, 
+	 multiplies them against eachother, then returns
+	 the result.
+	 *************************************/
+
+	public static int Max (int num1, int num2) {
+
+		if (num1 > num2) {
+			return num1;
+
+			else {
+				return num2;
+			}
+		}
+		
+
+	}
 }
 
